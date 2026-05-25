@@ -1,0 +1,40 @@
+{
+  "name": "smart-building-editor",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0",
+    "pinia": "^2.1.7",
+    "element-plus": "^2.6.1",
+    "echarts": "^5.5.0",
+    "es-drager": "^1.2.0",
+    "panzoom": "^9.4.3",
+    "mitt": "^3.0.1",
+    "file-saver": "^2.0.5",
+    "html2canvas": "^1.4.1",
+    "axios": "^1.6.7",
+    "sortablejs": "^1.15.2",
+    "@element-plus/icons-vue": "^2.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "typescript": "^5.4.2",
+    "vite": "^5.1.6",
+    "vue-tsc": "^2.0.6",
+    "sass": "^1.71.1",
+    "@types/file-saver": "^2.0.7",
+    "@types/sortablejs": "^1.15.8",
+    "eslint": "^8.57.0",
+    "@typescript-eslint/eslint-plugin": "^7.1.0",
+    "@typescript-eslint/parser": "^7.1.0",
+    "eslint-plugin-vue": "^9.22.0",
+    "prettier": "^3.2.5"
+  }
+}

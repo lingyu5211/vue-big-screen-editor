@@ -1,0 +1,24 @@
+:root {
+  --bg-primary: #0f1325;
+  --bg-secondary: #1a1f3a;
+  --bg-tertiary: #22284a;
+  --border-color: #2a2f4a;
+  --text-primary: #cfd4e0;
+  --text-secondary: #8892a4;
+  --accent: #4fc3f7;
+  --danger: #ef5350;
+  --success: #66bb6a;
+  --warning: #ffa726;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2a2f4a; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #3a3f5a; }
+
+.el-button--primary { --el-button-bg-color: #4fc3f7; --el-button-border-color: #4fc3f7; }
+.el-tabs__item { color: #8892a4; }
+.el-tabs__item.is-active { color: #4fc3f7; }
+.el-tabs__active-bar { background-color: #4fc3f7; }
+.el-slider__bar { background-color: #4fc3f7; }
+.el-slider__button { border-color: #4fc3f7; }
